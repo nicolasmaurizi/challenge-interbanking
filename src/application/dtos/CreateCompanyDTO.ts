@@ -1,9 +1,11 @@
-import { IsString, IsEnum, IsOptional } from 'class-validator';
-import { CompanyType } from '../../domain/value-objects/CompanyType';
+import { IsString, IsEnum, IsOptional, Matches } from "class-validator";
+import { CompanyType } from "../../domain/value-objects/CompanyType";
 
 export class CreateCompanyDTO {
-  @IsString() name!: string;
-  @IsString() cuit!: string;
-  @IsEnum(CompanyType) type!: CompanyType;
-  @IsOptional() lastTransferAt?: Date;
+	@IsString() name!: string;
+	@IsString()
+	@Matches(/^\d{11}$/, { message: "CUIT must have exactly 11 digits" })
+	cuit!: string;
+	@IsEnum(CompanyType) type!: CompanyType;
+	@IsOptional() lastTransferAt?: Date;
 }
