@@ -54,9 +54,11 @@ npm run test
 ```
 src/
   application/    # Casos de uso
-  domain/         # Entidades y repositorios
+  config/         # Configuracion del ORM
+  domain/         # Entidades, repositorios y value-objects
   infrastructure/ # Implementaciones (TypeORM)
-  interface/      # Controladores
+  interface/      # Controladores / Excepciones
+  modules/        # Agrupa lógica
 ```
 
 ## Endpoints principales
@@ -64,6 +66,11 @@ src/
 - **POST** `/bank-transfers` → Registrar transferencia
 - **GET** `/companies/last-month-transfers` → Empresas con transferencias el último mes
 - **GET** `/companies/last-month-adhesions` → Empresas adheridas el último mes
+
+## AWS Lambda
+- Carpeta a nivel base con el codigo. (AWS)
+- Se utilizo Express para la codificación.
+- Se sugiere Serverless framework para su despliegue.
 
 ---
 > Proyecto de ejemplo para demostrar cómo implementar **NestJS + Clean Architecture** de forma modular y escalable.
