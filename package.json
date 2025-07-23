@@ -2,7 +2,8 @@
   "scripts": {
     "start": "ts-node src/main.ts",
     "start:dev": "ts-node-dev --respawn src/main.ts",
-    "build": "tsc"
+    "build": "tsc",
+    "test": "jest --watch"
   },
   "dependencies": {
     "@nestjs/common": "^11.1.5",
@@ -21,8 +22,12 @@
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.7",
+    "@nestjs/testing": "^11.1.5",
+    "@types/jest": "^30.0.0",
     "@types/node": "^24.1.0",
     "@types/uuid": "^10.0.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.3"
   }
