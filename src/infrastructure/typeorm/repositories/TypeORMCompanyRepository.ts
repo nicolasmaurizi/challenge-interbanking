@@ -40,4 +40,8 @@ export class TypeORMCompanyRepository implements CompanyRepository {
 	async updateLastTransferAt(companyId: string, date: Date): Promise<void> {
 		await this.repo.update(companyId, { lastTransferAt: date });
 	}
+
+	async findById(id: string): Promise<CompanyEntity | null> {
+		return await this.repo.findOne({ where: { id } });
+	}
 }

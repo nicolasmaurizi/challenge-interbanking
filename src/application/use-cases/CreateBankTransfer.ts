@@ -17,6 +17,11 @@ export class CreateBankTransfer {
 	async execute(dto: CreateBankTransferDTO): Promise<void> {
 		const movementDate = new Date(dto.movementDate);
 
+		const company = await this.companyRepo.findById(dto.companyId);
+		if (!company) {
+			throw new Error("Company not found");
+		}
+
 		const transfer = new BankTransfer(
 			uuid(),
 			dto.companyId,

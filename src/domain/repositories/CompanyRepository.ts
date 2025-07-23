@@ -5,4 +5,5 @@ export interface CompanyRepository {
   findTransferredSince(date: Date): Promise<Company[]>;
   findCreatedSince(date: Date): Promise<Company[]>;
   updateLastTransferAt(companyId: string, date: Date): Promise<void>;
+  findById(id: string): Promise<Company | null>;
 }
