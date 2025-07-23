@@ -17,5 +17,6 @@ import { FindCompaniesByAdhesionLastMonth } from '../application/use-cases/FindC
     FindCompaniesByTransferLastMonth,
     FindCompaniesByAdhesionLastMonth,
   ],
+    exports: ['CompanyRepository'],
 })
 export class CompanyModule {}
