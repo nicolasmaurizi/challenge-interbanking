@@ -1,13 +1,13 @@
 import * as dotenv from "dotenv";
 dotenv.config();
 import { NestFactory } from "@nestjs/core";
-import { CompanyModule } from "./modules/CompanyModule";
+import { AppModule } from "./app.module"; //
 import { ValidationPipe } from "@nestjs/common";
 import "reflect-metadata";
 
 async function bootstrap() {
-	const app = await NestFactory.create(CompanyModule, { cors: true });
-	app.useGlobalPipes(new ValidationPipe({ whitelist: true }));
+	const app = await NestFactory.create(AppModule, { cors: true });
+	app.useGlobalPipes(new ValidationPipe({ whitelist: true,transform: true }));
 
 	await app.listen(process.env.PORT || 3000);
 }
