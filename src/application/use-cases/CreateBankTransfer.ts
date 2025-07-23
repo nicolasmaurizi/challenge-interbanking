@@ -32,7 +32,6 @@ export class CreateBankTransfer {
 		);
 
 		await this.repo.create(transfer);
-
 		// update: lastTransferAt en Company
 		await this.companyRepo.updateLastTransferAt(dto.companyId, movementDate);
 	}
