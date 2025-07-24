@@ -15,6 +15,9 @@ Una API construida con **NestJS**, **TypeORM** y **PostgreSQL**, siguiendo princ
 ## Diagrama de arquitectura
 ![Arquitectura](./assets/images/arquitectura.png)
 
+## Documentación
+Para ver la documentación completa, visitá: [Documentacion-challenge-interbanking](https://documentacion-challenge-interbanking.netlify.app/)
+
 ## Modelo de datos
 ![Modelo de datos](./assets/images/modelo-datos.png)
 
