@@ -13,10 +13,10 @@ Una API construida con **NestJS**, **TypeORM** y **PostgreSQL**, siguiendo princ
 - Pruebas unitarias con **Jest**
 
 ## Diagrama de arquitectura
-![Arquitectura](./docs/arquitectura.png)
+![Arquitectura](./assets/images/arquitectura.png)
 
 ## Modelo de datos
-![Modelo de datos](./docs/modelo-datos.png)
+![Modelo de datos](./assets/images/modelo-datos.png)
 
 ## Requisitos previos
 - Node.js >= 18
