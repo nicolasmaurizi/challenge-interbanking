@@ -4,13 +4,24 @@ import { CreateCompanyDTO } from '../dtos/CreateCompanyDTO';
 import { Company } from '../../domain/entities/Company';
 import { v4 as uuid } from 'uuid';
 
+/**
+ * Caso de uso para crear una nueva empresa.
+ */
 export class CreateCompany {
+  /**
+   * @param repo Repositorio de empresas inyectado
+   */
   constructor(
     @Inject('CompanyRepository')
     private readonly repo: CompanyRepository,
   ) {}
 
-  async execute(dto: CreateCompanyDTO) {
+  /**
+   * Ejecuta la creación de una empresa.
+   * @param dto Datos para crear la empresa
+   * @returns Promise<void>
+   */
+  async execute(dto: CreateCompanyDTO): Promise<void> {
     const company = new Company(
       uuid(),
       dto.name,
