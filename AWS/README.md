@@ -43,3 +43,6 @@ PORT=3000
 409 Conflict → Empresa ya registrada (CUIT o razón social duplicados).
 500 Internal Server Error → Error en la base de datos u otro problema interno.
 
+## 📌 Notas
+La validación del CUIT utiliza el algoritmo oficial de AFIP para verificar el dígito.
+
